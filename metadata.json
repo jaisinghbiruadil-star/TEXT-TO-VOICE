@@ -1,0 +1,5 @@
+{
+  "name": "VoxGen Studio",
+  "description": "A high-fidelity AI-powered text-to-speech engine using Gemini 2.5 TTS to generate natural, human-like voiceovers in English and Hindi.",
+  "requestFramePermissions": []
+}
